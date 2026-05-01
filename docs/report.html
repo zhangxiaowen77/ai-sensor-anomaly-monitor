@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Sensor Anomaly Report</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 1000px; margin: 40px auto; line-height: 1.5; }
+    h1 { margin-bottom: 0; }
+    .subtitle { color: #555; margin-top: 4px; }
+    table { border-collapse: collapse; width: 100%; margin-top: 24px; }
+    th, td { border: 1px solid #ddd; padding: 10px; text-align: left; }
+    th { background: #f3f3f3; }
+    .summary { background: #f8f8f8; padding: 16px; border-radius: 8px; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <h1>AI-Assisted Sensor Anomaly Report</h1>
+  <p class="subtitle">A small systems engineering workflow: generate data → detect anomalies → validate with tests → report results.</p>
+  <div class="summary">
+    <strong>Total anomalies detected:</strong> 9
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th>Minute</th>
+        <th>Sensor Field</th>
+        <th>Value</th>
+        <th>Recent Baseline</th>
+        <th>Z-score</th>
+        <th>Reason</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>30</td><td>temperature_c</td><td>16.88</td><td>24.06</td><td>-16.5</td><td>temperature_c changed sharply compared with recent baseline</td></tr><tr><td>30</td><td>vibration_mm_s</td><td>4.06</td><td>1.56</td><td>18.91</td><td>vibration_mm_s changed sharply compared with recent baseline</td></tr><tr><td>30</td><td>pressure_kpa</td><td>94.58</td><td>101.04</td><td>-10.37</td><td>pressure_kpa changed sharply compared with recent baseline</td></tr><tr><td>65</td><td>temperature_c</td><td>30.78</td><td>24.04</td><td>15.5</td><td>temperature_c changed sharply compared with recent baseline</td></tr><tr><td>65</td><td>vibration_mm_s</td><td>4.25</td><td>1.6</td><td>19.17</td><td>vibration_mm_s changed sharply compared with recent baseline</td></tr><tr><td>65</td><td>pressure_kpa</td><td>109.67</td><td>100.78</td><td>17.31</td><td>pressure_kpa changed sharply compared with recent baseline</td></tr><tr><td>95</td><td>temperature_c</td><td>31.23</td><td>24.05</td><td>15.39</td><td>temperature_c changed sharply compared with recent baseline</td></tr><tr><td>95</td><td>vibration_mm_s</td><td>4.42</td><td>1.59</td><td>18.87</td><td>vibration_mm_s changed sharply compared with recent baseline</td></tr><tr><td>95</td><td>pressure_kpa</td><td>94.96</td><td>100.83</td><td>-9.77</td><td>pressure_kpa changed sharply compared with recent baseline</td></tr>
+    </tbody>
+  </table>
+</body>
+</html>
